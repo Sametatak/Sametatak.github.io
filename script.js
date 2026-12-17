@@ -85,6 +85,24 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }));
 
+    /* Photo lightbox */
+    const lb = document.querySelector('.lightbox');
+    if (lb) {
+        const lbImg = lb.querySelector('img');
+        const lbCap = lb.querySelector('.lightbox-cap');
+        const closeLb = () => { lb.classList.remove('active'); document.body.style.overflow = ''; };
+        document.querySelectorAll('img[data-lightbox]').forEach((img) => img.addEventListener('click', () => {
+            lbImg.src = img.currentSrc || img.src;
+            lbImg.alt = img.alt;
+            const cap = img.closest('figure')?.querySelector('figcaption');
+            lbCap.textContent = cap ? cap.textContent : img.alt;
+            lb.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }));
+        lb.addEventListener('click', (e) => { if (e.target !== lbImg) closeLb(); });
+        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLb(); });
+    }
+
     /* Modals */
     const open = (m) => { m.classList.add('active'); document.body.style.overflow = 'hidden'; };
     const close = (m) => { if (!m) return; m.classList.remove('active'); document.body.style.overflow = ''; };

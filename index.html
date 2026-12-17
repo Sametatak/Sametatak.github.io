@@ -3,16 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Samet Atak | Robotics Simulation Engineer</title>
-    <meta name="description" content="Samet Atak, robotics simulation engineer. Physics-based robot simulation, calibration and sim-to-real validation with NVIDIA Isaac Sim, Isaac Lab, MuJoCo, Gazebo, ROS 2 and ros2_control.">
-    <meta property="og:title" content="Samet Atak | Robotics Simulation Engineer">
-    <meta property="og:description" content="Physics-based robot simulation, calibration and sim-to-real validation. Isaac Sim, Isaac Lab, MuJoCo, Gazebo, ROS 2.">
-    <meta property="og:image" content="https://sametatak.github.io/assets/linkedin_pp.jpg">
+    <title>Samet Atak | Robotics &amp; Simulation Engineer</title>
+    <meta name="description" content="Samet Atak, robotics and simulation engineer in Istanbul. Autonomous robots in simulation and in the real world: robot simulation, physics tuning, controller timing and sim-to-real testing with Isaac Sim, Isaac Lab, MuJoCo, Gazebo and ROS 2. Njord 2023 winner.">
+    <meta property="og:title" content="Samet Atak | Robotics &amp; Simulation Engineer">
+    <meta property="og:description" content="I build robots, both in simulation and in the real world. Isaac Sim, MuJoCo, Gazebo, ROS 2. Njord 2023 winner.">
+    <meta property="og:image" content="https://sametatak.github.io/assets/njord-boat.jpg">
     <meta property="og:type" content="website">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=6">
+    <link rel="stylesheet" href="style.css?v=8">
     <script>
         try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
     </script>
@@ -24,9 +24,9 @@
             <a href="#top" class="brand"><span class="brand-mark">SA</span> Samet Atak</a>
             <nav>
                 <a href="#work" class="nav-link">Work</a>
+                <a href="#njord" class="nav-link">Njord</a>
                 <a href="#projects" class="nav-link">Projects</a>
                 <a href="#experience" class="nav-link">Experience</a>
-                <a href="#skills" class="nav-link">Skills</a>
                 <a href="#contact" class="nav-link">Contact</a>
             </nav>
             <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
@@ -41,16 +41,16 @@
         <!-- HERO -->
         <section class="hero container">
             <div class="hero-text">
-                <p class="eyebrow reveal">Robotics Simulation Engineer</p>
-                <h1 class="reveal">I build physics-based robot simulations and check them against how the robot really behaves.</h1>
-                <p class="lead reveal">Robot modeling, physics and contact tuning, controller timing and sim-to-real validation with <strong>NVIDIA Isaac Sim</strong>, <strong>Isaac Lab</strong>, <strong>MuJoCo</strong> and <strong>Gazebo</strong>, driven by ROS&nbsp;2 and ros2_control. Currently building simulation and test setups for factory robots at Forkon Robotics.</p>
+                <p class="eyebrow reveal">Robotics &amp; simulation engineer · Istanbul</p>
+                <h1 class="reveal">I build robots, both in simulation and in the real world.</h1>
+                <p class="lead reveal">Over the last few years I've worked on an autonomous boat that won <a href="#njord" class="inline-link">Njord 2023</a> in Norway, an outdoor ground vehicle, legged robots and robot arms. Today most of my work is in <strong>Isaac Sim</strong>, <strong>MuJoCo</strong> and <strong>Gazebo</strong>: building robot models, tuning physics and contact, getting controller timing right, and running the same code in simulation and on the real robot.</p>
                 <div class="links reveal">
                     <a href="assets/Samet_Atak_CV.pdf" target="_blank" class="btn btn-solid">Download CV</a>
                     <a href="https://github.com/Sametatak" target="_blank" class="btn">GitHub</a>
                     <a href="https://linkedin.com/in/samet-atak-506980250" target="_blank" class="btn">LinkedIn</a>
                     <button type="button" class="btn copy-email" data-email="sametatakwork@gmail.com">Copy email</button>
                 </div>
-                <p class="hero-meta reveal"><span class="dot"></span> Istanbul, Türkiye · Open to remote contract work · English C1</p>
+                <p class="hero-meta reveal"><span class="dot"></span> Available for remote contract work · English C1</p>
             </div>
             <div class="hero-side reveal">
                 <img src="assets/linkedin_pp.jpg" alt="Samet Atak" class="avatar">
@@ -60,240 +60,264 @@
         <!-- STATS -->
         <section class="container">
             <ul class="stats reveal">
-                <li><strong>3+ yrs</strong><span>robotics R&amp;D: ground, marine, legged, manipulators</span></li>
-                <li><strong>4 simulators</strong><span>Isaac Sim · Isaac Lab · MuJoCo · Gazebo</span></li>
-                <li><strong>250&ndash;500 Hz</strong><span>physics with ros2_control running inside the sim</span></li>
-                <li><strong>1st place</strong><span>Njord Autonomous Ship Challenge 2023</span></li>
+                <li><strong>3+ years</strong><span>on real robots: ground vehicle, boat, legged robot, arms</span></li>
+                <li><strong>Isaac Sim &amp; MuJoCo</strong><span>plus Isaac Lab and Gazebo</span></li>
+                <li><strong>ROS 2</strong><span>ros2_control, MoveIt 2, Nav2 · Python &amp; C++</span></li>
+                <li><strong>1st of 7</strong><span>international teams at Njord 2023, Norway</span></li>
             </ul>
         </section>
 
-        <!-- FOCUS -->
-        <section class="section container" id="focus">
-            <div class="section-head reveal">
-                <p class="eyebrow">What I work on</p>
-                <h2>Simulation you can trust</h2>
-            </div>
-            <div class="focus-grid">
-                <article class="focus reveal">
-                    <span class="focus-num">01</span>
-                    <h3>Robot modeling</h3>
-                    <p>URDF/xacro, USD and MJCF models with correct inertias, joint limits, drives and collision geometry. URDF&nbsp;→&nbsp;USD import and cleanup for Isaac Sim.</p>
-                </article>
-                <article class="focus reveal">
-                    <span class="focus-num">02</span>
-                    <h3>Physics &amp; contact calibration</h3>
-                    <p>Physics rate, solver (TGS) and iteration settings, drive gains, friction and contact offsets, tuned by test cases instead of guesswork.</p>
-                </article>
-                <article class="focus reveal">
-                    <span class="focus-num">03</span>
-                    <h3>Timing &amp; determinism</h3>
-                    <p>Physics steps, timeline frames, render frames, <code>/clock</code>, sensor and controller rates. Measured real-time factor and repeatability.</p>
-                </article>
-                <article class="focus reveal">
-                    <span class="focus-num">04</span>
-                    <h3>Sim-to-real validation</h3>
-                    <p>One codebase on simulation, vendor emulator and real hardware. Same controllers and topics, so sim and real data can be compared directly.</p>
-                </article>
-                <article class="focus reveal">
-                    <span class="focus-num">05</span>
-                    <h3>Test scenario design</h3>
-                    <p>Seeded, randomized scenes, motion profiles, load injection and fault cases. Logged signals plotted against reference in PlotJuggler / Python.</p>
-                </article>
-                <article class="focus reveal">
-                    <span class="focus-num">06</span>
-                    <h3>Technical documentation</h3>
-                    <p>Written reports with method, measurements, limits of the evidence and a configuration guide that a team can apply.</p>
-                </article>
-            </div>
-        </section>
-
-        <!-- INDUSTRIAL WORK -->
+        <!-- WORK AT FORKON -->
         <section id="work" class="section container">
             <div class="section-head reveal">
-                <p class="eyebrow">Industrial work · Forkon Robotics · 2026</p>
-                <h2>Simulation, calibration &amp; validation</h2>
-                <p class="section-note">Work done as Robotics Software Engineer (simulation &amp; testing). Descriptions are generalized: client, site and proprietary asset details are left out.</p>
+                <p class="eyebrow">Current work · Forkon Robotics · since 09/2026</p>
+                <h2>Simulation for factory robots</h2>
+                <p class="section-intro">The team builds automation for factories. My part is the simulation: bringing mobile robots, arms and grippers into NVIDIA Isaac Sim, connecting them to ROS&nbsp;2 the same way the real hardware is connected, and making sure we can trust what we see before anything gets built.</p>
+                <p class="section-note">I keep client names and project specifics off this page. Below is the kind of work it is.</p>
             </div>
 
-            <!-- Flagship case study -->
-            <article class="case reveal">
-                <div class="case-head">
-                    <span class="badge">Technical report</span>
-                    <h3>Simulation time &amp; physics-stepping study in Isaac Sim 6.1</h3>
-                    <p>Robot fleets, sensors and ros2_control controllers only behave like the real system if the simulation clock is configured right. I measured how Isaac Sim actually advances time and wrote the team's configuration guide.</p>
-                </div>
+            <div class="work-list">
 
-                <figure class="diagram">
-                    <svg viewBox="0 0 720 210" role="img" aria-label="Timing diagram: one 20 ms timeline frame contains five 4 ms physics steps; ros2_control updates every physics step; /clock and rendering run once per frame">
-                        <g font-family="JetBrains Mono, monospace" font-size="11" fill="currentColor">
-                            <text x="0" y="34" class="d-label">render frame</text>
-                            <text x="0" y="78" class="d-label">timeline frame</text>
-                            <text x="0" y="122" class="d-label">physics step</text>
-                            <text x="0" y="166" class="d-label">ros2_control</text>
-                        </g>
-                        <!-- render -->
-                        <rect x="120" y="20" width="560" height="22" rx="4" class="d-render"/>
-                        <text x="400" y="35" text-anchor="middle" class="d-in">1 render · optional, can be decoupled</text>
-                        <!-- timeline -->
-                        <rect x="120" y="64" width="560" height="22" rx="4" class="d-frame"/>
-                        <text x="400" y="79" text-anchor="middle" class="d-in">TCPS 50 → 20 ms sim time · /clock published on tick</text>
-                        <!-- physics steps -->
-                        <g class="d-step">
-                            <rect x="120" y="108" width="108" height="22" rx="4"/>
-                            <rect x="233" y="108" width="108" height="22" rx="4"/>
-                            <rect x="346" y="108" width="108" height="22" rx="4"/>
-                            <rect x="459" y="108" width="108" height="22" rx="4"/>
-                            <rect x="572" y="108" width="108" height="22" rx="4"/>
-                        </g>
-                        <g class="d-in" text-anchor="middle">
-                            <text x="174" y="123">4 ms</text><text x="287" y="123">4 ms</text><text x="400" y="123">4 ms</text><text x="513" y="123">4 ms</text><text x="626" y="123">4 ms</text>
-                        </g>
-                        <!-- controller ticks -->
-                        <g class="d-tick">
-                            <circle cx="174" cy="163" r="6"/><circle cx="287" cy="163" r="6"/><circle cx="400" cy="163" r="6"/><circle cx="513" cy="163" r="6"/><circle cx="626" cy="163" r="6"/>
-                        </g>
-                        <line x1="120" y1="192" x2="680" y2="192" class="d-axis"/>
-                        <text x="120" y="207" class="d-axis-t">0 ms</text>
-                        <text x="680" y="207" text-anchor="end" class="d-axis-t">20 ms (sim)</text>
-                    </svg>
-                    <figcaption>One timeline frame at TCPS 50 with 250 Hz physics: five physics steps per frame, the in-process controller manager runs on every step.</figcaption>
-                </figure>
-
-                <div class="case-cols">
-                    <div>
-                        <h4>Method</h4>
-                        <ul class="list">
-                            <li>Mapped the Kit app loop, fixed vs. variable stepping, timeline parameters and the physics step budget.</li>
-                            <li>Recorded update rate, real-time factor and <code>/clock</code> arrival times for several TCPS / frame-rate / physics-rate combinations.</li>
-                            <li>Compared CPU vs. GPU dynamics on a small articulated contact scene.</li>
-                            <li>Kept measured results apart from documentation claims; listed open questions.</li>
-                        </ul>
+                <article class="work-item reveal">
+                    <div class="work-meta">
+                        <span class="work-num">01</span>
+                        <p class="tags"><span>Isaac Sim</span><span>ros2_control</span><span>/clock</span></p>
                     </div>
-                    <div>
-                        <h4>Findings</h4>
+                    <div class="work-body">
+                        <h3>Simulation timing and controller settings</h3>
+                        <p>A simulator runs several clocks at once: the physics step, the timeline frame that ROS sees as <code>/clock</code>, the render frame, and every sensor and controller at its own rate. If these don't line up, a controller that looks fine in simulation behaves differently on the real robot. I worked out how Isaac Sim actually steps time, measured it on our own scenes and wrote it up as a guide the team now uses when setting up a new simulation.</p>
                         <ul class="list">
-                            <li>A low <code>minFrameRate</code> silently caps steps per frame: physics fell to <strong>0.80×</strong> timeline time.</li>
-                            <li>Small contact workloads: <strong>0.13 ms/step on CPU vs. ~2.5 ms on GPU</strong>, so GPU fell below real time.</li>
-                            <li>Fractional steps per tick give uneven 8/12 ms clock increments.</li>
-                            <li>Holding a cylindrical payload needed <strong>~200 Hz</strong> physics to avoid visible interpenetration in that setup.</li>
+                            <li>Which physics rate fits which job: driving around, picking things up, heavy contact.</li>
+                            <li>Running ros2_control inside the simulation loop vs. outside it, and what changes.</li>
+                            <li>Keeping sim time and wall time apart so runs are repeatable.</li>
+                            <li>When CPU physics is faster than GPU physics (small scenes) and when it isn't.</li>
                         </ul>
+                        <figure class="diagram">
+                            <svg viewBox="0 0 720 210" role="img" aria-label="Timing diagram: one 20 ms timeline frame contains five 4 ms physics steps; the controller runs every physics step; /clock and rendering run once per frame">
+                                <g font-family="JetBrains Mono, monospace" font-size="11">
+                                    <text x="0" y="34" class="d-label">render frame</text>
+                                    <text x="0" y="78" class="d-label">timeline frame</text>
+                                    <text x="0" y="122" class="d-label">physics step</text>
+                                    <text x="0" y="166" class="d-label">controller</text>
+                                </g>
+                                <rect x="120" y="20" width="560" height="22" rx="4" class="d-render"/>
+                                <text x="400" y="35" text-anchor="middle" class="d-in">1 render (optional, can be decoupled)</text>
+                                <rect x="120" y="64" width="560" height="22" rx="4" class="d-frame"/>
+                                <text x="400" y="79" text-anchor="middle" class="d-in">1 timeline frame = 20 ms sim time · /clock</text>
+                                <g class="d-step">
+                                    <rect x="120" y="108" width="108" height="22" rx="4"/>
+                                    <rect x="233" y="108" width="108" height="22" rx="4"/>
+                                    <rect x="346" y="108" width="108" height="22" rx="4"/>
+                                    <rect x="459" y="108" width="108" height="22" rx="4"/>
+                                    <rect x="572" y="108" width="108" height="22" rx="4"/>
+                                </g>
+                                <g class="d-in" text-anchor="middle">
+                                    <text x="174" y="123">4 ms</text><text x="287" y="123">4 ms</text><text x="400" y="123">4 ms</text><text x="513" y="123">4 ms</text><text x="626" y="123">4 ms</text>
+                                </g>
+                                <g class="d-tick">
+                                    <circle cx="174" cy="163" r="6"/><circle cx="287" cy="163" r="6"/><circle cx="400" cy="163" r="6"/><circle cx="513" cy="163" r="6"/><circle cx="626" cy="163" r="6"/>
+                                </g>
+                                <line x1="120" y1="192" x2="680" y2="192" class="d-axis"/>
+                                <text x="120" y="207" class="d-axis-t">0 ms</text>
+                                <text x="680" y="207" text-anchor="end" class="d-axis-t">20 ms (sim)</text>
+                            </svg>
+                            <figcaption>Example setup: 50 frames per second of sim time, 250 Hz physics. Five physics steps per frame, and the controller runs on every step.</figcaption>
+                        </figure>
                     </div>
+                </article>
+
+                <article class="work-item reveal">
+                    <div class="work-meta">
+                        <span class="work-num">02</span>
+                        <p class="tags"><span>Test design</span><span>PlotJuggler</span></p>
+                    </div>
+                    <div class="work-body">
+                        <h3>Does the physics wait for a slow controller?</h3>
+                        <p>This came up in a team meeting. If a controller takes too long, does the simulation slow down with it, or does it keep going with an old command? Instead of guessing, I built a small test: the same motion sent three different ways (plain topic, forward controller, trajectory controller), with an adjustable delay added to the control loop. Plotting commanded vs. actual position next to the real-time factor answered it clearly, and it changed how we set up controllers in our simulations.</p>
+                    </div>
+                </article>
+
+                <article class="work-item reveal">
+                    <div class="work-meta">
+                        <span class="work-num">03</span>
+                        <p class="tags"><span>Contact</span><span>Joint drives</span><span>USD</span></p>
+                    </div>
+                    <div class="work-body">
+                        <h3>Gripper and payload tests</h3>
+                        <p>For a new gripper we needed the joint forces while it carries a heavy part along a rail, at different mounting angles and speeds. I set up the gripper and rail in simulation, drove them with acceleration and constant-speed profiles and read the efforts back. A good part of the job was tuning drive gains and contact settings until the part actually stayed in the fingers instead of slowly sinking through them. The numbers went to the mechanical team as design feedback.</p>
+                    </div>
+                </article>
+
+                <article class="work-item reveal">
+                    <div class="work-meta">
+                        <span class="work-num">04</span>
+                        <p class="tags"><span>Sim-to-real</span><span>MoveIt 2</span><span>F/T sensor</span></p>
+                    </div>
+                    <div class="work-body">
+                        <h3>Same code in simulation, emulator and on the real arm</h3>
+                        <p>For a robot arm cell I set things up so the same application, MoveIt config and controller names run on three backends: Isaac Sim, the arm maker's controller emulator, and the real arm. Switching is one launch argument. A test written in simulation runs unchanged on hardware, and the logs from both can be compared side by side.</p>
+                        <ul class="list">
+                            <li>Simulated force/torque sensor at the wrist.</li>
+                            <li>Protective stop rebuilt in simulation from force, effort and tracking-error limits, so crashes stop the arm in sim the way they do in real life.</li>
+                        </ul>
+                        <figure class="diagram">
+                            <svg viewBox="0 0 720 190" role="img" aria-label="One application layer on top of three interchangeable backends: Isaac Sim, controller emulator, real arm">
+                                <rect x="110" y="12" width="500" height="50" rx="8" class="d-frame"/>
+                                <text x="360" y="34" text-anchor="middle" class="d-in d-strong">Same application</text>
+                                <text x="360" y="51" text-anchor="middle" class="d-in d-sub">MoveIt config · controller names · topics · tests</text>
+                                <path d="M240 62 L120 118 M360 62 L360 118 M480 62 L600 118" class="d-link"/>
+                                <rect x="20" y="118" width="200" height="56" rx="8" class="d-box"/>
+                                <text x="120" y="142" text-anchor="middle" class="d-in d-strong">Isaac Sim</text>
+                                <text x="120" y="160" text-anchor="middle" class="d-in d-sub">physics, contacts, sim time</text>
+                                <rect x="260" y="118" width="200" height="56" rx="8" class="d-box"/>
+                                <text x="360" y="142" text-anchor="middle" class="d-in d-strong">Controller emulator</text>
+                                <text x="360" y="160" text-anchor="middle" class="d-in d-sub">real driver, wall time</text>
+                                <rect x="500" y="118" width="200" height="56" rx="8" class="d-box d-real"/>
+                                <text x="600" y="142" text-anchor="middle" class="d-in d-strong">Real arm</text>
+                                <text x="600" y="160" text-anchor="middle" class="d-in d-sub">same launch, backend:=real</text>
+                            </svg>
+                        </figure>
+                    </div>
+                </article>
+
+                <article class="work-item reveal">
+                    <div class="work-meta">
+                        <span class="work-num">05</span>
+                        <p class="tags"><span>Randomization</span><span>Mobile manipulation</span></p>
+                    </div>
+                    <div class="work-body">
+                        <h3>Randomized factory scenes for mobile manipulation</h3>
+                        <p>Testing a mobile robot with an arm in one fixed scene doesn't tell you much. I built scenes where shelves and stock are placed randomly from a seed, so every run is different but any run can be repeated exactly. A ROS&nbsp;2 service swaps the robot while the simulator keeps running: a different arm, a different gripper or a new start pose. Stock items use simple collision shapes, which keeps the physics stable and fast when there are many of them.</p>
+                    </div>
+                </article>
+
+                <article class="work-item reveal">
+                    <div class="work-meta">
+                        <span class="work-num">06</span>
+                        <p class="tags"><span>URDF / xacro</span><span>USD</span></p>
+                    </div>
+                    <div class="work-body">
+                        <h3>Robot models for simulation</h3>
+                        <p>Almost all of this starts with a model. I write and clean up URDF/xacro descriptions, import them into USD, and fix what the import gets wrong: inertias, joint limits, drive gains, and collision meshes that are too detailed or missing.</p>
+                    </div>
+                </article>
+            </div>
+
+            <aside class="lessons reveal">
+                <h3>A few things this work taught me</h3>
+                <ul>
+                    <li>Default physics settings are a starting point. Grasping needed a much higher physics rate than the default before parts stopped sinking into the fingers.</li>
+                    <li>Log sim time and wall time separately. Many "controller bugs" turned out to be timing.</li>
+                    <li>In a report, keep what you measured apart from what you read in the docs.</li>
+                </ul>
+            </aside>
+        </section>
+
+        <!-- NJORD -->
+        <section id="njord" class="njord">
+            <div class="container">
+                <div class="njord-head reveal">
+                    <p class="eyebrow">Competition · Trondheim, Norway · August 2023</p>
+                    <h2>Njord 2023: first place at an international autonomous ship challenge</h2>
                 </div>
 
-                <div class="table-wrap">
-                    <table>
-                        <caption>Measured loop pacing (CPU physics, fixed stepping)</caption>
-                        <thead><tr><th>TCPS / target FPS / physics</th><th>Loop updates/s (measured / target)</th><th>Real-time factor</th></tr></thead>
-                        <tbody>
-                            <tr><td>50 / 50 / 250–500 Hz</td><td>49.9 / 50</td><td>0.997–0.998</td></tr>
-                            <tr><td>50 / 60 / 250–500 Hz</td><td>99.1–99.4 / 100</td><td>0.991–0.994</td></tr>
-                            <tr><td>60 / 60 / 300 Hz</td><td>59.75 / 60</td><td>0.996</td></tr>
-                            <tr><td>60 / 70–80 / 300 Hz</td><td>114.7–115.9 / 120</td><td>0.956–0.966</td></tr>
-                        </tbody>
-                    </table>
+                <div class="njord-gallery reveal">
+                    <figure class="ng-main">
+                        <img src="assets/njord-boat.jpg" alt="Vesselbee 02 autonomous catamaran on the water in Trondheim" data-lightbox>
+                        <figcaption>Vesselbee 02 running on its own in Trondheim harbour.</figcaption>
+                    </figure>
+                    <figure class="ng-tall">
+                        <img src="assets/njord-course.jpg" alt="Competition course with red and green buoys and two autonomous boats" data-lightbox>
+                        <figcaption>On the course, between the buoys.</figcaption>
+                    </figure>
+                    <figure class="ng-wide">
+                        <img src="assets/njord-team.jpg" alt="ITU Autobee team at the Njord competition site" data-lightbox>
+                        <figcaption>ITU Autobee at the harbour. I'm on the far right.</figcaption>
+                    </figure>
                 </div>
-                <p class="tags"><span>Isaac Sim 6.1</span><span>PhysX TGS</span><span>ROS 2 Jazzy</span><span>/clock</span><span>Python</span><span>Data analysis</span></p>
-            </article>
 
-            <div class="work-grid">
-                <article class="card reveal">
-                    <span class="badge">Controller timing</span>
-                    <h3>Does the physics wait for a slow controller?</h3>
-                    <p>A test rig that runs the same trapezoidal motion with three command paths: topic bridge, external forward controller, and a JointTrajectoryController inside the in-sim controller manager. A load controller adds a set compute time per cycle.</p>
-                    <ul class="list">
-                        <li>Logged reference vs. measured position/velocity, compute time and real-time factor, all sim-time stamped.</li>
-                        <li>Shows whether the sim slows down (RTF &lt; 1) or the controller loses sync when the 4 ms budget is exceeded.</li>
-                    </ul>
-                    <p class="tags"><span>ros2_control</span><span>JTC</span><span>250 Hz</span><span>PlotJuggler</span></p>
-                </article>
-
-                <article class="card reveal">
-                    <span class="badge">Contact &amp; dynamics</span>
-                    <h3>Gripper payload test rig</h3>
-                    <p>A three-finger gripper on a prismatic rail carrying a 7&nbsp;kg cylindrical payload. A trajectory generator drives constant-acceleration / constant-velocity profiles at different mounting angles to read joint efforts and check grip stability.</p>
-                    <ul class="list">
-                        <li>Hand-written USD layers for physics rate, drive gains and rail mount; offline tool to change axis and angle.</li>
-                        <li>Fed design feedback to the mechanical team (mounting and length vs. requirements).</li>
-                    </ul>
-                    <p class="tags"><span>USD</span><span>PhysX drives</span><span>Effort measurement</span><span>xacro</span></p>
-                </article>
-
-                <article class="card reveal">
-                    <span class="badge">Sim-to-real</span>
-                    <h3>One robot cell, three backends</h3>
-                    <p>The same application code, MoveIt config, controller names and topics run on Isaac Sim physics, the URSim controller emulator (Docker) and a real UR e-series arm, so test results move straight from sim to hardware.</p>
-                    <ul class="list">
-                        <li>Simulated F/T sensor on the wrist, protective-stop emulator using effort, tracking-error and force thresholds.</li>
-                        <li>Digital-twin mode: contacts in Isaac stop the emulated controller.</li>
-                    </ul>
-                    <p class="tags"><span>UR10e / UR12e</span><span>URSim</span><span>MoveIt 2</span><span>F/T sensing</span></p>
-                </article>
-
-                <article class="card reveal">
-                    <span class="badge">Scenario generation</span>
-                    <h3>Randomized factory scenes for mobile manipulation</h3>
-                    <p>Seeded, randomized warehouse/factory scenes for an AMR with a UR arm on top. Robots are respawned by a ROS 2 service with any UR model and gripper (2F-85, 2F-140, suction) for repeatable test runs.</p>
-                    <ul class="list">
-                        <li>Collision simplified to one proxy collider per payload to keep the physics stable and fast.</li>
-                        <li>Custom mobile base and arm models built as URDF and converted to USD.</li>
-                    </ul>
-                    <p class="tags"><span>Domain randomization</span><span>URDF → USD</span><span>Nav / teleop</span><span>Simulation services</span></p>
-                </article>
+                <div class="njord-body">
+                    <div class="njord-text reveal">
+                        <p>Njord is an international student competition for autonomous ships, held in Trondheim. In 2023, seven university teams from six countries took part, among them MIT, NTNU, IIT Madras and the University of Strathclyde. Our team, ITU Autobee, was the only one from Türkiye. We won.</p>
+                        <p>The boat had to get through three stages on its own, with nobody at the controls:</p>
+                        <ol class="stages">
+                            <li><span>1</span><div><strong>Route planning and navigation</strong>Plan a route through a course marked with buoys and follow it to the goal.</div></li>
+                            <li><span>2</span><div><strong>Obstacle avoidance</strong>The organisers sent another vessel straight into our path without warning. The boat had to see it with the lidar and re-plan around it.</div></li>
+                            <li><span>3</span><div><strong>Docking</strong>Find the dock and berth there, again without any help.</div></li>
+                        </ol>
+                        <p>I was on the ROS team and worked on the navigation, perception and control software. Watching code that had only run on our laptops work in a Norwegian harbour, in front of a jury, is a big part of why I care so much about testing things properly now.</p>
+                    </div>
+                    <aside class="njord-facts reveal">
+                        <dl>
+                            <div><dt>Result</dt><dd>1st place</dd></div>
+                            <div><dt>Field</dt><dd>7 teams, 6 countries</dd></div>
+                            <div><dt>Stages</dt><dd>Navigation, obstacle avoidance, docking</dd></div>
+                            <div><dt>Boat</dt><dd>Vesselbee 02, 1.5 m catamaran, 32 kg</dd></div>
+                            <div><dt>Sensors</dt><dd>2D lidar, RTK GPS</dd></div>
+                            <div><dt>Software</dt><dd>Custom autonomy stack on ROS</dd></div>
+                        </dl>
+                        <div class="teknofest">
+                            <img src="assets/teknofest-sm.jpg" alt="Teknofest TİKA autonomous ground vehicle" data-lightbox loading="lazy">
+                            <p><strong>Also with Autobee:</strong> finalist at Teknofest TİKA with an autonomous agricultural ground vehicle.</p>
+                        </div>
+                    </aside>
+                </div>
             </div>
         </section>
 
         <!-- PROJECTS -->
         <section id="projects" class="section container">
             <div class="section-head reveal">
-                <p class="eyebrow">Open-source &amp; research</p>
+                <p class="eyebrow">Open source &amp; research</p>
                 <h2>Projects</h2>
+                <p class="section-intro">Things I built on my own or at university. Most are on GitHub.</p>
             </div>
             <div class="proj-grid">
                 <a class="proj reveal" href="https://github.com/Sametatak/unitree-g1-tracking-isaaclab" target="_blank">
-                    <div class="proj-visual v-isaac"><span>Isaac Lab · PhysX</span></div>
+                    <div class="proj-visual v-isaac"><span>Isaac Lab</span></div>
                     <div class="proj-body">
-                        <h3>Unitree G1 humanoid motion tracking (RL)</h3>
-                        <p>29-DoF tracking policy trained in Isaac Lab. Robustness through randomized foot friction, torso CoM offsets, ground slopes up to 20° and growing lateral pushes (0.35 → 0.8 m/s).</p>
+                        <h3>Humanoid motion tracking with RL</h3>
+                        <p>Trained a Unitree G1 policy in Isaac Lab to dance the halay, a Turkish folk dance. To make it hold up, I randomized foot friction, torso mass offset and ground slope, and pushed the robot harder and harder during training.</p>
                         <span class="more">GitHub ↗</span>
                     </div>
                 </a>
                 <a class="proj reveal" href="https://github.com/Sametatak/unitree_rl_mjlab" target="_blank">
-                    <div class="proj-visual v-mujoco"><span>MuJoCo · MJCF</span></div>
+                    <div class="proj-visual v-mujoco"><span>MuJoCo</span></div>
                     <div class="proj-body">
-                        <h3>Video → humanoid motion imitation pipeline</h3>
-                        <p>Single-camera video to 3D human motion (GVHMR), retargeted to the 29-DoF G1 (GMR), then motion-tracking RL training in MuJoCo.</p>
+                        <h3>From a single video to a humanoid</h3>
+                        <p>A pipeline that takes an ordinary single-camera video of a person, turns it into 3D motion, retargets it to the G1 and trains a tracking policy in MuJoCo.</p>
                         <span class="more">GitHub ↗</span>
                     </div>
                 </a>
                 <a class="proj reveal" href="https://github.com/Sametatak/Mppi_ros" target="_blank">
                     <div class="proj-img"><img src="assets/mppi-ros-overview.png" alt="MPPI planner in RViz and Gazebo" loading="lazy"></div>
                     <div class="proj-body">
-                        <h3>MPPI motion planning (graduation project)</h3>
-                        <p>Mode-aware MPPI planner using predicted obstacle trajectories and a time-to-collision safety layer. Python sim with a bicycle model plus a ROS 2 / Gazebo version with scenario tests.</p>
+                        <h3>MPPI motion planning</h3>
+                        <p>My graduation project: an MPPI planner that uses where other vehicles are likely to go, with a time-to-collision safety layer on top. Python simulation plus a ROS&nbsp;2 / Gazebo version.</p>
                         <span class="more">GitHub ↗</span>
                     </div>
                 </a>
                 <a class="proj reveal" href="https://github.com/Sametatak/cartpole-control-mpc-rl" target="_blank">
-                    <div class="proj-img"><img src="assets/repo-cartpole.gif" alt="Cartpole control" loading="lazy"></div>
+                    <div class="proj-img"><img src="assets/repo-cartpole.gif" alt="Cart-pole control" loading="lazy"></div>
                     <div class="proj-body">
-                        <h3>Cart-pole: MPC vs. reinforcement learning</h3>
-                        <p>Inverted-pendulum stabilization in ROS 2 and Gazebo, comparing a model-based MPC with a PPO policy on the same plant.</p>
+                        <h3>Cart-pole: MPC vs. RL</h3>
+                        <p>Balancing an inverted pendulum in Gazebo, once with MPC and once with a PPO policy, on the same model so the two can be compared fairly.</p>
                         <span class="more">GitHub ↗</span>
                     </div>
                 </a>
                 <a class="proj reveal" href="https://github.com/Sametatak/legged_control" target="_blank">
                     <div class="proj-img"><img src="assets/repo-legged.gif" alt="Quadruped control in Gazebo" loading="lazy"></div>
                     <div class="proj-body">
-                        <h3>Quadruped locomotion control</h3>
-                        <p>Trotting and stair climbing for a quadruped in Gazebo; related R&amp;D work on elevation mapping for uneven terrain.</p>
+                        <h3>Quadruped walking</h3>
+                        <p>Trotting and stair climbing for a quadruped in Gazebo.</p>
                         <span class="more">GitHub ↗</span>
                     </div>
                 </a>
                 <a class="proj reveal" href="https://github.com/Sametatak/custom_mcl_ros2" target="_blank">
-                    <div class="proj-visual v-loc"><span>ROS 2 · 2D lidar</span></div>
+                    <div class="proj-visual v-loc"><span>ROS 2 · lidar</span></div>
                     <div class="proj-body">
-                        <h3>Localization with a scan–map check</h3>
-                        <p>EMCL2 particle filter with an ICP-like scan-to-map score and a supervisor node, so a converged but wrong pose is detected in kidnapped-robot tests.</p>
+                        <h3>Localization that knows when it's lost</h3>
+                        <p>A particle filter that is sure of itself can still be wrong. I added a scan-to-map check and a supervisor that rejects a wrong pose in kidnapped-robot tests.</p>
                         <span class="more">GitHub ↗</span>
                     </div>
                 </a>
@@ -301,15 +325,15 @@
                     <div class="proj-img"><img src="assets/repo-hardware.png" alt="RGB-D and lidar SLAM" loading="lazy"></div>
                     <div class="proj-body">
                         <h3>RGB-D and lidar SLAM</h3>
-                        <p>RGB-D and lidar SLAM with simulated sensors in Gazebo.</p>
+                        <p>SLAM with simulated RGB-D and lidar sensors in Gazebo.</p>
                         <span class="more">GitHub ↗</span>
                     </div>
                 </a>
                 <div class="proj reveal">
-                    <div class="proj-visual v-arm"><span>LeRobot · SO-ARM101</span></div>
+                    <div class="proj-visual v-arm"><span>LeRobot</span></div>
                     <div class="proj-body">
-                        <h3>Imitation learning on a robot arm</h3>
-                        <p>Trained ACT and SmolVLA policies with LeRobot on a real SO-ARM101 arm for pick-and-place, from teleoperated demonstrations.</p>
+                        <h3>Teaching a robot arm by demonstration</h3>
+                        <p>Recorded pick-and-place demos on a real SO-ARM101 arm and trained ACT and SmolVLA policies on them with LeRobot.</p>
                     </div>
                 </div>
             </div>
@@ -318,8 +342,8 @@
         <!-- FIELD ROBOTICS -->
         <section class="section container" id="field">
             <div class="section-head reveal">
-                <p class="eyebrow">Real hardware</p>
-                <h2>Field robotics</h2>
+                <p class="eyebrow">Real hardware · 2024–2025</p>
+                <h2>Autonomous ground vehicle</h2>
             </div>
             <article class="project reveal">
                 <div class="player">
@@ -335,12 +359,12 @@
                     <button class="vtab" data-slide="1" role="tab">Video 2</button>
                 </div>
                 <div class="project-text">
-                    <p class="kicker">Machine Arge · TÜBİTAK-supported R&amp;D · 2024–2025</p>
-                    <h3>Autonomous ground vehicle</h3>
+                    <p class="kicker">Machine Arge · TÜBİTAK-supported R&amp;D</p>
+                    <p>An outdoor robot that drives itself to GPS waypoints and goes around obstacles. I owned the software architecture and integration.</p>
                     <ul class="list">
-                        <li>ROS navigation stack: SLAM, path planning and obstacle avoidance; owned system architecture and integration.</li>
-                        <li>Outdoor localization fusing Intel RealSense visual odometry, GPS and IMU; STM32 embedded control.</li>
-                        <li>Autonomous GPS waypoint navigation tested under real field conditions.</li>
+                        <li>ROS navigation: SLAM, path planning, obstacle avoidance.</li>
+                        <li>Localization from RealSense visual odometry, GPS and IMU.</li>
+                        <li>Low-level control on STM32 microcontrollers.</li>
                     </ul>
                 </div>
             </article>
@@ -358,7 +382,7 @@
                     <div class="tl-body">
                         <h3>Robotics Software Engineer, Simulation &amp; Testing</h3>
                         <p class="tl-org">Forkon Robotics · Istanbul</p>
-                        <p>Simulation of factory automation in NVIDIA Isaac Sim with ROS 2: mobile robots, manipulators and grippers. Physics/timing configuration, test rigs, sim-to-real workflows and technical reports.</p>
+                        <p>Isaac Sim and ROS&nbsp;2 simulation of factory robots: mobile robots, arms and grippers. Physics and timing setup, test rigs, sim-to-real workflows and internal technical reports.</p>
                     </div>
                 </li>
                 <li class="reveal">
@@ -366,7 +390,7 @@
                     <div class="tl-body">
                         <h3>Software Intern, Localization, Test &amp; Verification</h3>
                         <p class="tl-org">Beko (Arçelik) R&amp;D · Istanbul</p>
-                        <p>AMCL and Cartographer localization for a robot vacuum: initial pose recovery and kidnapped-robot scenarios, validated under changing real-world conditions.</p>
+                        <p>Localization for a robot vacuum with AMCL and Cartographer. Worked on recovering the pose when the robot is picked up and moved, and tested it in changing real-world conditions.</p>
                     </div>
                 </li>
                 <li class="reveal">
@@ -374,7 +398,7 @@
                     <div class="tl-body">
                         <h3>R&amp;D Intern, Control Algorithms &amp; Simulation</h3>
                         <p class="tl-org">Aware Robotics · Hybrid</p>
-                        <p>Legged-robot control validated in ROS 2 simulation; elevation mapping and terrain representation for uneven ground.</p>
+                        <p>Legged-robot control tested in ROS&nbsp;2 simulation, and elevation mapping for walking on uneven ground.</p>
                     </div>
                 </li>
                 <li class="reveal">
@@ -382,7 +406,7 @@
                     <div class="tl-body">
                         <h3>Machine Learning Researcher</h3>
                         <p class="tl-org">University of Kassel · Germany</p>
-                        <p>Ensemble regression with automated hyperparameter tuning; large experiment runs on a compute server; technical report and paper.</p>
+                        <p>Ensemble regression and automated hyperparameter tuning. Ran large experiment batches on a compute server and co-wrote a technical report and paper.</p>
                     </div>
                 </li>
                 <li class="reveal">
@@ -390,7 +414,7 @@
                     <div class="tl-body">
                         <h3>Autonomous Systems Developer</h3>
                         <p class="tl-org">Machine Arge · Yıldız Teknopark</p>
-                        <p>Navigation, sensor fusion and embedded control for an autonomous ground vehicle (see above).</p>
+                        <p>The autonomous ground vehicle above.</p>
                     </div>
                 </li>
                 <li class="reveal">
@@ -398,7 +422,7 @@
                     <div class="tl-body">
                         <h3>Software Developer, Navigation &amp; Control</h3>
                         <p class="tl-org">ITU Autobee · Autonomous ship team</p>
-                        <p>Navigation, perception and control for autonomous marine vehicles. Winner of Njord 2023, finalist at Teknofest.</p>
+                        <p>Navigation, perception and control for our autonomous boats. Njord 2023 winners, Teknofest finalists.</p>
                     </div>
                 </li>
             </ol>
@@ -421,76 +445,50 @@
                 <h2>Skills</h2>
             </div>
             <dl class="skills reveal">
-                <div><dt>Simulators</dt><dd>NVIDIA Isaac Sim 6.1, Isaac Lab, MuJoCo, Gazebo; Unity (basic)</dd></div>
-                <div><dt>Robot description</dt><dd>URDF / xacro, USD (USDA layers, payloads), MJCF, SDF</dd></div>
-                <div><dt>Physics</dt><dd>Rigid-body &amp; articulation dynamics, PhysX TGS solver, joint drives and gains, contact, friction and collider setup, CPU vs. GPU physics</dd></div>
-                <div><dt>Control</dt><dd>ros2_control, JointTrajectoryController, MPC / MPPI, PID, MoveIt 2, Nav2</dd></div>
-                <div><dt>Sensors</dt><dd>Simulated F/T, lidar, RGB-D, IMU, GPS; real RealSense, GPS-IMU fusion</dd></div>
-                <div><dt>Data &amp; testing</dt><dd>Scenario design, domain randomization, sim-time logging, PlotJuggler, NumPy / pandas / Matplotlib</dd></div>
-                <div><dt>ML</dt><dd>Reinforcement learning (PPO), imitation learning (ACT, SmolVLA), PyTorch, hyperparameter optimization</dd></div>
-                <div><dt>Languages &amp; tools</dt><dd>Python, C++, C, MATLAB/Simulink, ROS 2 Jazzy, Docker, Git, Linux, NVIDIA RTX GPU workstation</dd></div>
-                <div><dt>Spoken</dt><dd>Turkish (native), English (C1), German (A2)</dd></div>
+                <div><dt>Simulators</dt><dd>NVIDIA Isaac Sim, Isaac Lab, MuJoCo, Gazebo; some Unity</dd></div>
+                <div><dt>Robot description</dt><dd>URDF / xacro, USD, MJCF, SDF</dd></div>
+                <div><dt>Physics</dt><dd>Rigid-body and articulation dynamics, joint drives and gains, contact and friction, collision setup, solver and step-rate settings</dd></div>
+                <div><dt>Control</dt><dd>ros2_control, trajectory controllers, MPC / MPPI, PID, MoveIt 2, Nav2</dd></div>
+                <div><dt>Sensors</dt><dd>Simulated force/torque, lidar, RGB-D, IMU, GPS. On real robots: RealSense, lidar, RTK GPS, IMU</dd></div>
+                <div><dt>Testing &amp; data</dt><dd>Test scenarios, randomized scenes, logging in sim time, PlotJuggler, NumPy, pandas, Matplotlib</dd></div>
+                <div><dt>Machine learning</dt><dd>Reinforcement learning (PPO), imitation learning (ACT, SmolVLA), PyTorch</dd></div>
+                <div><dt>Code &amp; tools</dt><dd>Python, C++, C, MATLAB/Simulink, ROS&nbsp;2, Docker, Git, Linux, NVIDIA RTX</dd></div>
+                <div><dt>Languages</dt><dd>Turkish (native), English (C1), German (A2)</dd></div>
             </dl>
         </section>
 
-        <!-- WRITING + AWARDS -->
+        <!-- WRITING -->
         <section id="writing" class="section container">
-            <div class="two-col">
-                <div>
-                    <div class="section-head reveal">
-                        <p class="eyebrow">Writing</p>
-                        <h2>Papers &amp; reports</h2>
-                    </div>
-                    <div class="pubs">
-                        <div class="pub reveal">
-                            <span class="pub-type">Technical report · 2026 · internal</span>
-                            <h3>Simulation Time Configuration in Isaac Sim 6.1</h3>
-                            <p class="pub-meta">Method, measurements and a scenario configuration guide. Summary above; full text is internal.</p>
-                        </div>
-                        <a class="pub reveal" href="assets/MRT-report3.pdf" target="_blank">
-                            <span class="pub-type">Technical report · 2025</span>
-                            <h3>Advancing Ensemble Regression: Automated Hyperparameter Tuning of the Diversity–Accuracy Trade-Off</h3>
-                            <p class="pub-meta">University of Kassel, Germany</p>
-                            <span class="more">Read PDF ↗</span>
-                        </a>
-                        <a class="pub reveal" href="assets/IEEE_Paper.pdf" target="_blank">
-                            <span class="pub-type">Paper · 2025</span>
-                            <h3>Real-Time Face Recognition and Tracking in MATLAB</h3>
-                            <p class="pub-meta">S. Atak, Ü. Delihasan</p>
-                            <span class="more">Read PDF ↗</span>
-                        </a>
-                    </div>
+            <div class="section-head reveal">
+                <p class="eyebrow">Writing</p>
+                <h2>Papers &amp; reports</h2>
+            </div>
+            <div class="pubs">
+                <div class="pub reveal">
+                    <span class="pub-type">Technical report · 2026 · internal</span>
+                    <h3>Simulation Time Configuration in Isaac Sim</h3>
+                    <p class="pub-meta">How the simulator steps time, what we measured, and which settings to use for which kind of scenario.</p>
                 </div>
-                <div>
-                    <div class="section-head reveal">
-                        <p class="eyebrow">Competitions</p>
-                        <h2>Awards</h2>
-                    </div>
-                    <div class="awards">
-                        <button type="button" class="award reveal" data-target-modal="#njord-modal">
-                            <div class="award-img"><img src="assets/njord-1.jpg" alt="Njord Challenge" loading="lazy"></div>
-                            <div>
-                                <span class="pub-type">Winner · 2023 · Trondheim, Norway</span>
-                                <h3>Njord, The Autonomous Ship Challenge</h3>
-                            </div>
-                        </button>
-                        <button type="button" class="award reveal" data-target-modal="#teknofest-modal">
-                            <div class="award-img"><img src="assets/teknofest.jpg" alt="Teknofest" loading="lazy"></div>
-                            <div>
-                                <span class="pub-type">Finalist</span>
-                                <h3>Teknofest TİKA, agricultural unmanned ground vehicle</h3>
-                            </div>
-                        </button>
-                    </div>
-                </div>
+                <a class="pub reveal" href="assets/MRT-report3.pdf" target="_blank">
+                    <span class="pub-type">Technical report · 2025</span>
+                    <h3>Advancing Ensemble Regression: Automated Hyperparameter Tuning of the Diversity–Accuracy Trade-Off</h3>
+                    <p class="pub-meta">University of Kassel, Germany</p>
+                    <span class="more">Read PDF ↗</span>
+                </a>
+                <a class="pub reveal" href="assets/IEEE_Paper.pdf" target="_blank">
+                    <span class="pub-type">Paper · 2025</span>
+                    <h3>Real-Time Face Recognition and Tracking in MATLAB</h3>
+                    <p class="pub-meta">S. Atak, Ü. Delihasan</p>
+                    <span class="more">Read PDF ↗</span>
+                </a>
             </div>
         </section>
 
         <!-- CONTACT -->
         <section id="contact" class="section container">
             <div class="contact reveal">
-                <h2>Need a simulation that matches the real robot?</h2>
-                <p>I'm available for remote contract work on robot simulation, physics calibration and sim-to-real validation.</p>
+                <h2>Let's talk</h2>
+                <p>I'm open to remote contract work on robot simulation, physics tuning and sim-to-real testing. The fastest way to reach me is email.</p>
                 <div class="links">
                     <button type="button" class="btn btn-solid copy-email" data-email="sametatakwork@gmail.com">sametatakwork@gmail.com</button>
                     <a href="https://linkedin.com/in/samet-atak-506980250" target="_blank" class="btn">LinkedIn</a>
@@ -507,33 +505,12 @@
 
     <div class="toast" role="status" aria-live="polite"></div>
 
-    <!-- MODALS -->
-    <div class="modal" id="njord-modal" role="dialog" aria-modal="true" aria-label="Njord">
-        <div class="modal-overlay"></div>
-        <div class="modal-content">
-            <button class="modal-close" aria-label="Close">&times;</button>
-            <h3>Njord, The Autonomous Ship Challenge</h3>
-            <p>As a member of the ITU Autobee ROS team, we took first place at the 2023 Njord Autonomous Ship Challenge in Norway with a fully autonomous vessel for navigation, obstacle avoidance and docking.</p>
-            <div class="gallery">
-                <img src="assets/njord-1.jpg" alt="Njord photo 1" loading="lazy">
-                <img src="assets/njord-2.jpg" alt="Njord photo 2" loading="lazy">
-                <img src="assets/njord-3.jpg" alt="Njord photo 3" loading="lazy">
-            </div>
-        </div>
+    <div class="lightbox" role="dialog" aria-modal="true" aria-label="Photo">
+        <button class="lightbox-close" aria-label="Close">&times;</button>
+        <img alt="">
+        <p class="lightbox-cap"></p>
     </div>
 
-    <div class="modal" id="teknofest-modal" role="dialog" aria-modal="true" aria-label="Teknofest">
-        <div class="modal-overlay"></div>
-        <div class="modal-content">
-            <button class="modal-close" aria-label="Close">&times;</button>
-            <h3>Teknofest TİKA</h3>
-            <p>With the ITU Autobee team we reached the finals of the Teknofest TİKA competition with an autonomous agricultural ground vehicle.</p>
-            <div class="gallery single">
-                <img src="assets/teknofest.jpg" alt="Teknofest photo" loading="lazy">
-            </div>
-        </div>
-    </div>
-
-    <script src="script.js?v=6"></script>
+    <script src="script.js?v=8"></script>
 </body>
 </html>
