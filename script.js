@@ -21,6 +21,9 @@ document.addEventListener('DOMContentLoaded', () => {
         const y = window.scrollY + 120;
         let current = null;
         sections.forEach((s) => { if (s.offsetTop <= y) current = s.id; });
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4 && sections.length) {
+            current = sections[sections.length - 1].id;
+        }
         navLinks.forEach((l) => l.classList.toggle('active', l.getAttribute('href') === '#' + current));
     };
     window.addEventListener('scroll', onScroll, { passive: true });
