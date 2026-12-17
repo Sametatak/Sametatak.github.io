@@ -12,7 +12,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=8">
+    <link rel="stylesheet" href="style.css?v=9">
     <script>
         try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
     </script>
@@ -72,145 +72,44 @@
             <div class="section-head reveal">
                 <p class="eyebrow">Current work · Forkon Robotics · since 09/2026</p>
                 <h2>Simulation for factory robots</h2>
-                <p class="section-intro">The team builds automation for factories. My part is the simulation: bringing mobile robots, arms and grippers into NVIDIA Isaac Sim, connecting them to ROS&nbsp;2 the same way the real hardware is connected, and making sure we can trust what we see before anything gets built.</p>
-                <p class="section-note">I keep client names and project specifics off this page. Below is the kind of work it is.</p>
             </div>
 
-            <div class="work-list">
+            <div class="forkon reveal">
+                <div class="forkon-text">
+                    <p class="forkon-lead">At Forkon Robotics I build the simulation side of factory automation. I work with <strong>robot arms and AMRs</strong> (autonomous mobile robots) in <strong>NVIDIA Isaac Sim</strong>, connected to ROS&nbsp;2 the same way the real robots are, so the software can be developed and tested before it touches hardware.</p>
+                    <ul class="forkon-list">
+                        <li><strong>Randomized environments.</strong> Factory and warehouse scenes generated from a seed: every run is different, any run can be repeated.</li>
+                        <li><strong>Synthetic data.</strong> Randomized scenes and sensor output for training and testing perception.</li>
+                        <li><strong>Controller simulation.</strong> ros2_control running inside the simulator, hardware interface and controller plugins, trajectory and gain settings.</li>
+                        <li><strong>Physics and timing.</strong> Physics step, render and controller rates, joint drives and contact settings, tuned so the robot behaves like the real one.</li>
+                        <li><strong>Software architecture.</strong> ROS&nbsp;2 packages and launch setup that let the same code run in simulation and on the real robot.</li>
+                    </ul>
+                    <p class="tags"><span>Isaac Sim</span><span>ROS 2</span><span>ros2_control</span><span>MoveIt 2</span><span>USD / URDF</span><span>Python</span><span>C++</span></p>
+                </div>
 
-                <article class="work-item reveal">
-                    <div class="work-meta">
-                        <span class="work-num">01</span>
-                        <p class="tags"><span>Isaac Sim</span><span>ros2_control</span><span>/clock</span></p>
-                    </div>
-                    <div class="work-body">
-                        <h3>Simulation timing and controller settings</h3>
-                        <p>A simulator runs several clocks at once: the physics step, the timeline frame that ROS sees as <code>/clock</code>, the render frame, and every sensor and controller at its own rate. If these don't line up, a controller that looks fine in simulation behaves differently on the real robot. I worked out how Isaac Sim actually steps time, measured it on our own scenes and wrote it up as a guide the team now uses when setting up a new simulation.</p>
-                        <ul class="list">
-                            <li>Which physics rate fits which job: driving around, picking things up, heavy contact.</li>
-                            <li>Running ros2_control inside the simulation loop vs. outside it, and what changes.</li>
-                            <li>Keeping sim time and wall time apart so runs are repeatable.</li>
-                            <li>When CPU physics is faster than GPU physics (small scenes) and when it isn't.</li>
-                        </ul>
-                        <figure class="diagram">
-                            <svg viewBox="0 0 720 210" role="img" aria-label="Timing diagram: one 20 ms timeline frame contains five 4 ms physics steps; the controller runs every physics step; /clock and rendering run once per frame">
-                                <g font-family="JetBrains Mono, monospace" font-size="11">
-                                    <text x="0" y="34" class="d-label">render frame</text>
-                                    <text x="0" y="78" class="d-label">timeline frame</text>
-                                    <text x="0" y="122" class="d-label">physics step</text>
-                                    <text x="0" y="166" class="d-label">controller</text>
-                                </g>
-                                <rect x="120" y="20" width="560" height="22" rx="4" class="d-render"/>
-                                <text x="400" y="35" text-anchor="middle" class="d-in">1 render (optional, can be decoupled)</text>
-                                <rect x="120" y="64" width="560" height="22" rx="4" class="d-frame"/>
-                                <text x="400" y="79" text-anchor="middle" class="d-in">1 timeline frame = 20 ms sim time · /clock</text>
-                                <g class="d-step">
-                                    <rect x="120" y="108" width="108" height="22" rx="4"/>
-                                    <rect x="233" y="108" width="108" height="22" rx="4"/>
-                                    <rect x="346" y="108" width="108" height="22" rx="4"/>
-                                    <rect x="459" y="108" width="108" height="22" rx="4"/>
-                                    <rect x="572" y="108" width="108" height="22" rx="4"/>
-                                </g>
-                                <g class="d-in" text-anchor="middle">
-                                    <text x="174" y="123">4 ms</text><text x="287" y="123">4 ms</text><text x="400" y="123">4 ms</text><text x="513" y="123">4 ms</text><text x="626" y="123">4 ms</text>
-                                </g>
-                                <g class="d-tick">
-                                    <circle cx="174" cy="163" r="6"/><circle cx="287" cy="163" r="6"/><circle cx="400" cy="163" r="6"/><circle cx="513" cy="163" r="6"/><circle cx="626" cy="163" r="6"/>
-                                </g>
-                                <line x1="120" y1="192" x2="680" y2="192" class="d-axis"/>
-                                <text x="120" y="207" class="d-axis-t">0 ms</text>
-                                <text x="680" y="207" text-anchor="end" class="d-axis-t">20 ms (sim)</text>
-                            </svg>
-                            <figcaption>Example setup: 50 frames per second of sim time, 250 Hz physics. Five physics steps per frame, and the controller runs on every step.</figcaption>
-                        </figure>
-                    </div>
-                </article>
-
-                <article class="work-item reveal">
-                    <div class="work-meta">
-                        <span class="work-num">02</span>
-                        <p class="tags"><span>Test design</span><span>PlotJuggler</span></p>
-                    </div>
-                    <div class="work-body">
-                        <h3>Does the physics wait for a slow controller?</h3>
-                        <p>This came up in a team meeting. If a controller takes too long, does the simulation slow down with it, or does it keep going with an old command? Instead of guessing, I built a small test: the same motion sent three different ways (plain topic, forward controller, trajectory controller), with an adjustable delay added to the control loop. Plotting commanded vs. actual position next to the real-time factor answered it clearly, and it changed how we set up controllers in our simulations.</p>
-                    </div>
-                </article>
-
-                <article class="work-item reveal">
-                    <div class="work-meta">
-                        <span class="work-num">03</span>
-                        <p class="tags"><span>Contact</span><span>Joint drives</span><span>USD</span></p>
-                    </div>
-                    <div class="work-body">
-                        <h3>Gripper and payload tests</h3>
-                        <p>For a new gripper we needed the joint forces while it carries a heavy part along a rail, at different mounting angles and speeds. I set up the gripper and rail in simulation, drove them with acceleration and constant-speed profiles and read the efforts back. A good part of the job was tuning drive gains and contact settings until the part actually stayed in the fingers instead of slowly sinking through them. The numbers went to the mechanical team as design feedback.</p>
-                    </div>
-                </article>
-
-                <article class="work-item reveal">
-                    <div class="work-meta">
-                        <span class="work-num">04</span>
-                        <p class="tags"><span>Sim-to-real</span><span>MoveIt 2</span><span>F/T sensor</span></p>
-                    </div>
-                    <div class="work-body">
-                        <h3>Same code in simulation, emulator and on the real arm</h3>
-                        <p>For a robot arm cell I set things up so the same application, MoveIt config and controller names run on three backends: Isaac Sim, the arm maker's controller emulator, and the real arm. Switching is one launch argument. A test written in simulation runs unchanged on hardware, and the logs from both can be compared side by side.</p>
-                        <ul class="list">
-                            <li>Simulated force/torque sensor at the wrist.</li>
-                            <li>Protective stop rebuilt in simulation from force, effort and tracking-error limits, so crashes stop the arm in sim the way they do in real life.</li>
-                        </ul>
-                        <figure class="diagram">
-                            <svg viewBox="0 0 720 190" role="img" aria-label="One application layer on top of three interchangeable backends: Isaac Sim, controller emulator, real arm">
-                                <rect x="110" y="12" width="500" height="50" rx="8" class="d-frame"/>
-                                <text x="360" y="34" text-anchor="middle" class="d-in d-strong">Same application</text>
-                                <text x="360" y="51" text-anchor="middle" class="d-in d-sub">MoveIt config · controller names · topics · tests</text>
-                                <path d="M240 62 L120 118 M360 62 L360 118 M480 62 L600 118" class="d-link"/>
-                                <rect x="20" y="118" width="200" height="56" rx="8" class="d-box"/>
-                                <text x="120" y="142" text-anchor="middle" class="d-in d-strong">Isaac Sim</text>
-                                <text x="120" y="160" text-anchor="middle" class="d-in d-sub">physics, contacts, sim time</text>
-                                <rect x="260" y="118" width="200" height="56" rx="8" class="d-box"/>
-                                <text x="360" y="142" text-anchor="middle" class="d-in d-strong">Controller emulator</text>
-                                <text x="360" y="160" text-anchor="middle" class="d-in d-sub">real driver, wall time</text>
-                                <rect x="500" y="118" width="200" height="56" rx="8" class="d-box d-real"/>
-                                <text x="600" y="142" text-anchor="middle" class="d-in d-strong">Real arm</text>
-                                <text x="600" y="160" text-anchor="middle" class="d-in d-sub">same launch, backend:=real</text>
-                            </svg>
-                        </figure>
-                    </div>
-                </article>
-
-                <article class="work-item reveal">
-                    <div class="work-meta">
-                        <span class="work-num">05</span>
-                        <p class="tags"><span>Randomization</span><span>Mobile manipulation</span></p>
-                    </div>
-                    <div class="work-body">
-                        <h3>Randomized factory scenes for mobile manipulation</h3>
-                        <p>Testing a mobile robot with an arm in one fixed scene doesn't tell you much. I built scenes where shelves and stock are placed randomly from a seed, so every run is different but any run can be repeated exactly. A ROS&nbsp;2 service swaps the robot while the simulator keeps running: a different arm, a different gripper or a new start pose. Stock items use simple collision shapes, which keeps the physics stable and fast when there are many of them.</p>
-                    </div>
-                </article>
-
-                <article class="work-item reveal">
-                    <div class="work-meta">
-                        <span class="work-num">06</span>
-                        <p class="tags"><span>URDF / xacro</span><span>USD</span></p>
-                    </div>
-                    <div class="work-body">
-                        <h3>Robot models for simulation</h3>
-                        <p>Almost all of this starts with a model. I write and clean up URDF/xacro descriptions, import them into USD, and fix what the import gets wrong: inertias, joint limits, drive gains, and collision meshes that are too detailed or missing.</p>
-                    </div>
-                </article>
+                <figure class="diagram diagram-sm">
+                    <svg viewBox="0 0 400 168" role="img" aria-label="One timeline frame of 20 ms contains five 4 ms physics steps; the controller updates every physics step and rendering happens once per frame">
+                        <text x="0" y="26" class="d-label">render</text>
+                        <text x="0" y="62" class="d-label">frame</text>
+                        <text x="0" y="98" class="d-label">physics</text>
+                        <text x="0" y="134" class="d-label">control</text>
+                        <rect x="70" y="13" width="320" height="18" rx="4" class="d-render"/>
+                        <rect x="70" y="49" width="320" height="18" rx="4" class="d-frame"/>
+                        <text x="230" y="62" text-anchor="middle" class="d-in">20 ms · /clock</text>
+                        <g class="d-step">
+                            <rect x="70" y="85" width="60" height="18" rx="3"/><rect x="135" y="85" width="60" height="18" rx="3"/><rect x="200" y="85" width="60" height="18" rx="3"/><rect x="265" y="85" width="60" height="18" rx="3"/><rect x="330" y="85" width="60" height="18" rx="3"/>
+                        </g>
+                        <g class="d-in" text-anchor="middle">
+                            <text x="100" y="98">4 ms</text><text x="165" y="98">4 ms</text><text x="230" y="98">4 ms</text><text x="295" y="98">4 ms</text><text x="360" y="98">4 ms</text>
+                        </g>
+                        <g class="d-tick">
+                            <circle cx="100" cy="130" r="5"/><circle cx="165" cy="130" r="5"/><circle cx="230" cy="130" r="5"/><circle cx="295" cy="130" r="5"/><circle cx="360" cy="130" r="5"/>
+                        </g>
+                        <line x1="70" y1="152" x2="390" y2="152" class="d-axis"/>
+                    </svg>
+                    <figcaption>Physics, frame and controller rates have to line up. Here: 250 Hz physics, controller on every step.</figcaption>
+                </figure>
             </div>
-
-            <aside class="lessons reveal">
-                <h3>A few things this work taught me</h3>
-                <ul>
-                    <li>Default physics settings are a starting point. Grasping needed a much higher physics rate than the default before parts stopped sinking into the fingers.</li>
-                    <li>Log sim time and wall time separately. Many "controller bugs" turned out to be timing.</li>
-                    <li>In a report, keep what you measured apart from what you read in the docs.</li>
-                </ul>
-            </aside>
         </section>
 
         <!-- NJORD -->
@@ -382,7 +281,7 @@
                     <div class="tl-body">
                         <h3>Robotics Software Engineer, Simulation &amp; Testing</h3>
                         <p class="tl-org">Forkon Robotics · Istanbul</p>
-                        <p>Isaac Sim and ROS&nbsp;2 simulation of factory robots: mobile robots, arms and grippers. Physics and timing setup, test rigs, sim-to-real workflows and internal technical reports.</p>
+                        <p>Isaac Sim and ROS&nbsp;2 simulation of robot arms and AMRs: randomized environments, synthetic data, controller simulation with ros2_control, physics and timing setup, and the software architecture around it.</p>
                     </div>
                 </li>
                 <li class="reveal">

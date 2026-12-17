@@ -148,51 +148,16 @@ h4 { font-size: .78rem; font-family: var(--mono); text-transform: uppercase; let
 .inline-link { color: var(--accent); font-weight: 600; border-bottom: 1px solid color-mix(in srgb, var(--accent) 40%, transparent); }
 .inline-link:hover { border-bottom-color: var(--accent); }
 
-/* Work list (Forkon) */
-.work-list { border-top: 1px solid var(--line); }
-.work-item { display: grid; grid-template-columns: 200px 1fr; gap: 40px; padding: 36px 0; border-bottom: 1px solid var(--line); }
-.work-body { min-width: 0; }
-.work-meta { display: flex; flex-direction: column; gap: 14px; }
-.work-num { font-family: var(--mono); font-size: .85rem; color: var(--accent); }
-.work-body h3 { font-size: 1.25rem; letter-spacing: -0.015em; margin-bottom: 10px; }
-.work-body > p { color: var(--muted); max-width: 72ch; }
-.work-body .list { margin-top: 16px; }
-.lessons {
-    margin-top: 40px; padding: 28px 32px; border-radius: var(--radius);
-    background: var(--accent-soft); border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent);
+/* Forkon summary */
+.forkon {
+    display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 40px; align-items: start;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 36px;
 }
-.lessons h3 { margin-bottom: 14px; }
-.lessons ul { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-.lessons li { font-size: .93rem; color: var(--text); padding-left: 14px; border-left: 2px solid var(--accent); }
-
-.diagram {
-    margin: 28px 0; padding: 22px 22px 14px; border-radius: 12px;
-    background: var(--surface-2); border: 1px solid var(--line); color: var(--muted);
-}
-.diagram svg { width: 100%; height: auto; display: block; }
-.diagram figcaption { font-size: .85rem; margin-top: 8px; }
-.d-label { fill: var(--muted); }
-.d-render { fill: color-mix(in srgb, var(--accent-2) 22%, transparent); stroke: var(--accent-2); stroke-width: 1; }
-.d-frame { fill: color-mix(in srgb, var(--accent) 18%, transparent); stroke: var(--accent); stroke-width: 1; }
-.d-step rect { fill: var(--surface); stroke: var(--accent); stroke-width: 1; }
-.d-tick circle { fill: var(--accent); }
-.d-in, .d-in text { font-family: var(--mono); font-size: 11px; fill: var(--text); }
-.d-box { fill: var(--surface); stroke: var(--line); stroke-width: 1.5; }
-.d-real { stroke: var(--accent); }
-.d-link { stroke: var(--muted); stroke-width: 1.5; fill: none; stroke-dasharray: 4 4; }
-.d-strong { font-weight: 600; font-size: 12.5px !important; font-family: var(--sans) !important; }
-.d-sub { fill: var(--muted) !important; font-size: 10.5px !important; }
-.d-axis { stroke: var(--line); stroke-width: 1.5; }
-.d-axis-t { font-family: var(--mono); font-size: 10.5px; fill: var(--muted); }
-
-.list { margin-top: 16px; }
-.lessons {
-    margin-top: 40px; padding: 28px 32px; border-radius: var(--radius);
-    background: var(--accent-soft); border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent);
-}
-.lessons h3 { margin-bottom: 14px; }
-.lessons ul { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-.lessons li { font-size: .93rem; color: var(--text); padding-left: 14px; border-left: 2px solid var(--accent); }
+.forkon-lead { font-size: 1.05rem; margin-bottom: 22px; }
+.forkon-lead strong { font-weight: 600; }
+.forkon-list { list-style: none; display: grid; gap: 12px; margin-bottom: 24px; }
+.forkon-list li { color: var(--muted); font-size: .95rem; padding-left: 16px; border-left: 2px solid var(--accent); }
+.forkon-list strong { color: var(--text); font-weight: 600; }
 
 .diagram {
     margin: 28px 0; padding: 22px 22px 14px; border-radius: 12px;
@@ -208,8 +173,10 @@ h4 { font-size: .78rem; font-family: var(--mono); text-transform: uppercase; let
 .d-in, .d-in text { font-family: var(--mono); font-size: 11px; fill: var(--text); }
 .d-axis { stroke: var(--line); stroke-width: 1.5; }
 .d-axis-t { font-family: var(--mono); font-size: 10.5px; fill: var(--muted); }
+.diagram-sm { margin: 0; padding: 18px 18px 12px; }
+.diagram-sm .d-label { font-family: var(--mono); font-size: 11px; }
+.diagram-sm figcaption { font-size: .8rem; }
 
-.case-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-bottom: 28px; }
 .list { list-style: none; display: grid; gap: 8px; }
 .list li { position: relative; padding-left: 18px; font-size: .94rem; color: var(--muted); }
 .list li::before { content: ''; position: absolute; left: 0; top: .62em; width: 7px; height: 7px; border-radius: 2px; background: var(--accent); opacity: .75; }
@@ -406,11 +373,8 @@ footer { padding: 40px 24px 48px; }
     .stats { grid-template-columns: 1fr 1fr; }
     .stats li:nth-child(3) { border-left: 0; }
     .stats li:nth-child(n+3) { border-top: 1px solid var(--line); }
-    .edu, .njord-body { grid-template-columns: 1fr; }
-    .work-item { grid-template-columns: minmax(0, 1fr); gap: 14px; padding: 28px 0; }
-    .work-meta { flex-direction: row; align-items: center; flex-wrap: wrap; }
-    .lessons ul { grid-template-columns: 1fr; gap: 14px; }
-    .lessons { padding: 22px; }
+    .edu, .njord-body, .forkon { grid-template-columns: minmax(0, 1fr); }
+    .forkon { padding: 24px; gap: 28px; }
     .pubs { grid-template-columns: 1fr; }
     .njord { padding: 64px 0 72px; margin-top: 80px; }
     .njord-body { gap: 28px; }
@@ -426,5 +390,5 @@ footer { padding: 40px 24px 48px; }
     .ng-tall { grid-row: auto; aspect-ratio: 3 / 4; }
     .proj-grid { grid-template-columns: 1fr; }
     .diagram { padding: 14px 10px 10px; overflow-x: auto; }
-    .diagram svg { min-width: 560px; }
+
 }
